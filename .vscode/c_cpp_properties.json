@@ -1,0 +1,56 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "/home/alber/Documents/ultimatePortal/include",
+                "/home/alber/Documents/ultimatePortal/src",
+                "/home/alber/.platformio/packages/framework-arduino-avr/cores/arduino",
+                "/home/alber/.platformio/packages/framework-arduino-avr/variants/eightanaloginputs",
+                "/home/alber/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
+                "/home/alber/.platformio/packages/framework-arduino-avr/libraries/HID/src",
+                "/home/alber/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
+                "/home/alber/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
+                "/home/alber/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
+                ""
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "/home/alber/Documents/ultimatePortal/include",
+                    "/home/alber/Documents/ultimatePortal/src",
+                    "/home/alber/.platformio/packages/framework-arduino-avr/cores/arduino",
+                    "/home/alber/.platformio/packages/framework-arduino-avr/variants/eightanaloginputs",
+                    "/home/alber/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
+                    "/home/alber/.platformio/packages/framework-arduino-avr/libraries/HID/src",
+                    "/home/alber/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
+                    "/home/alber/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
+                    "/home/alber/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
+                    ""
+                ]
+            },
+            "defines": [
+                "PLATFORMIO=60119",
+                "ARDUINO_AVR_NANO",
+                "F_CPU=16000000L",
+                "ARDUINO_ARCH_AVR",
+                "ARDUINO=10808",
+                "__AVR_ATmega328P__",
+                ""
+            ],
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++11",
+            "compilerPath": "/home/alber/.platformio/packages/toolchain-atmelavr/bin/avr-gcc",
+            "compilerArgs": [
+                "-mmcu=atmega328p",
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}
